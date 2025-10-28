@@ -9,7 +9,7 @@
         <thead>
             <tr>
                 <th>Nomor Surat</th>
-                <th>Perihal</th>
+                <th>judul</th>
                 <th>Tujuan</th>
                 <th>Dibuat oleh</th>
                 <th>Aksi</th>

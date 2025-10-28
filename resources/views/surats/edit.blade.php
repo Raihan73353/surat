@@ -28,7 +28,7 @@
         </div>
 
         <div class="mb-3">
-            <label for="perihal" class="form-label">Perihal</label>
+            <label for="perihal" class="form-label">Judul</label>
             <input type="text" name="perihal" id="perihal" class="form-control"
                    value="{{ old('perihal', $surat->perihal) }}" required>
         </div>

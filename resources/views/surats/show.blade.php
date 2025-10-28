@@ -14,7 +14,7 @@
                     <td>: {{ $surat->nomor_surat }}</td>
                 </tr>
                 <tr>
-                    <th>Perihal</th>
+                    <th>judul</th>
                     <td>: {{ $surat->perihal }}</td>
                 </tr>
                 <tr>
